@@ -135,3 +135,15 @@ button[type="submit"] {
     background-color: #2135A6;
     color: #FFFFFF;
 }
+input.invalido,
+select.invalido {
+  border-color: #d93025 !important;
+}
+
+.erro {
+  display: block;
+  color: #d93025;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  min-height: 18px;
+}
