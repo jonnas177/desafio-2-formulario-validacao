@@ -1,0 +1,137 @@
+/* Reset básico e fonte padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #292524;
+}
+
+/* Container principal dividindo a tela em duas colunas */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Lado esquerdo: Formulário (fundo branco) */
+.formulario {
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 48px 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Lado direito: Ilustração e identidade visual (fundo azul) */
+.ilustracao {
+    flex: 1;
+    background-color: #2135A6;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+/* Espaçamento entre o título, subtítulo e formulário */
+.formulario h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.formulario p {
+    color: #57534E;
+    margin-bottom: 24px;
+}
+
+.formulario h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+/* Cada grupo de campo */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 14px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #FFFFFF;
+}
+
+.campo input:focus,
+.campo select:focus {
+    outline: none;
+    border-color: #2135A6;
+}
+
+/* Mensagem de erro abaixo do campo */
+.erro {
+    color: #DC2626;
+    font-size: 12px;
+    margin-top: 4px;
+    min-height: 16px;
+}
+
+/* Checkbox de consentimento */
+.campo-checkbox {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+.campo-checkbox input {
+    width: auto;
+    margin-top: 3px;
+}
+
+.campo-checkbox label {
+    font-weight: 400;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* Botões */
+.botoes {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #2135A6;
+}
+
+button[type="reset"] {
+    background-color: #FFFFFF;
+    color: #2135A6;
+}
+
+button[type="submit"] {
+    background-color: #2135A6;
+    color: #FFFFFF;
+}
